@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ccc;
+}
+
+/* Header */
+header {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  gap: 20px;
+  text-align: center;
+}
+
+.about img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.about p {
+  max-width: 600px;
+  color: #000;
+
+}
+
+/* Skills Section */
+.skills {
+  padding: 40px;
+  background: #f4f4f4;
+}
+
+.skills ul {
+  list-style: none;
+}
+
+.skills li {
+  background: white;
+  margin: 5px 0;
+  padding: 10px;
+  border-left: 5px solid #333;
+}
+
+/* Projects Section */
+.projects {
+  padding: 40px;
+}
+
+.project-card {
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 40px;
+  background: #f4f4f4;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+}
